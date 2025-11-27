@@ -1,6 +1,6 @@
 # Implementation-of-Filters
 
-# Implementation-of-filter
+
 ## Aim:
 To implement filters for smoothing and sharpening the images in the spatial domain.
 ## Software Required:
@@ -32,8 +32,8 @@ End the program.
 </br> 
 
 ## Program
-### Developed By : MOHAMED NADHEEM N
-### Register Number :212223240091
+### Developed By : MOENISH BAALAN G
+### Register Number :212223220057
 </br>
 
 ## 1. Smoothing Filters
